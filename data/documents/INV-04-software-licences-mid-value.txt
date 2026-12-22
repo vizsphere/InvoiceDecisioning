@@ -1,0 +1,15 @@
+Source: pdf
+Supplier: Adatum Software plc
+Invoice No: ADS-2302
+Invoice Date: 2026-12-05
+PO Number: PO-4502
+Cost Centre: CC-100
+Category: software
+Currency: GBP
+
+Description                          Qty   Unit price      Amount
+Design suite licence, annual          40       300.00   12,000.00
+
+Subtotal: 12,000.00
+VAT (20%): 2,400.00
+Total: 14,400.00

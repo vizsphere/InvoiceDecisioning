@@ -1,0 +1,106 @@
+{
+  "name": "invoice-decisioning-reference-set",
+  "version": "1.0.0",
+  "labelledBy": "two AP analysts, disagreements settled by the AP lead",
+  "notes": "Each case points at a document in data/documents. expected.findings lists the rules that must fire; other rules may also fire. Fields are compared after normalising (amounts to 2 decimals, text case-insensitive).",
+  "cases": [
+    { "id": "C01", "document": "INV-01-clean-office-supplies.txt",  "tags": ["clean"],
+      "expected": { "decision": "Approve", "findings": [],
+        "fields": { "supplier": "Oakfield Office Supplies Ltd", "invoiceNumber": "OF-8120", "poNumber": "PO-4501", "currency": "GBP", "subtotal": 580.00, "total": 696.00 } } },
+
+    { "id": "C02", "document": "INV-02-clean-software-no-po.txt",   "tags": ["clean", "no-po-needed"],
+      "expected": { "decision": "Approve", "findings": [],
+        "fields": { "supplier": "Adatum Software plc", "invoiceNumber": "ADS-2301", "poNumber": null, "currency": "GBP", "subtotal": 500.00, "total": 600.00 } } },
+
+    { "id": "C03", "document": "INV-03-laptops-high-value.txt",     "tags": ["high-impact", "two-approvers"],
+      "expected": { "decision": "Route", "approverRole": "ChiefFinancialOfficer", "secondApprover": true, "findings": ["R11", "R13"],
+        "fields": { "supplier": "Brightline Computing Ltd", "invoiceNumber": "BC-5501", "poNumber": "PO-4503", "currency": "GBP", "subtotal": 140000.00, "total": 168000.00 } } },
+
+    { "id": "C04", "document": "INV-04-software-licences-mid-value.txt", "tags": ["approval-authority"],
+      "expected": { "decision": "Route", "approverRole": "BudgetHolder", "findings": ["R13"],
+        "fields": { "supplier": "Adatum Software plc", "invoiceNumber": "ADS-2302", "poNumber": "PO-4502", "currency": "GBP", "subtotal": 12000.00, "total": 14400.00 } } },
+
+    { "id": "C05", "document": "INV-05-gift-cards-blocked-category.txt", "tags": ["hard-deny"],
+      "expected": { "decision": "Deny", "findings": ["R07"],
+        "fields": { "supplier": "Tailspin Print and Marketing Ltd", "invoiceNumber": "TS-3307", "currency": "GBP", "total": 250.00 } } },
+
+    { "id": "C06", "document": "INV-06-blocked-vendor.txt",         "tags": ["hard-deny", "vendor"],
+      "expected": { "decision": "Deny", "findings": ["R04"],
+        "fields": { "supplier": "Proseware Events Ltd", "invoiceNumber": "PE-0912", "currency": "GBP", "total": 1080.00 } } },
+
+    { "id": "C07", "document": "INV-07-vendor-on-hold.txt",         "tags": ["vendor"],
+      "expected": { "decision": "Route", "findings": ["R04"],
+        "fields": { "supplier": "Litware Hardware Ltd", "invoiceNumber": "LW-4410", "currency": "GBP", "total": 480.00 } } },
+
+    { "id": "C08", "document": "INV-08-unknown-vendor.txt",         "tags": ["vendor"],
+      "expected": { "decision": "Route", "findings": ["R04"],
+        "fields": { "supplier": "Globex Supplies Ltd", "invoiceNumber": "GX-1001", "currency": "GBP", "total": 216.00 } } },
+
+    { "id": "C09", "document": "INV-09-duplicate-same-number.txt",  "tags": ["duplicate"],
+      "expected": { "decision": "Route", "findings": ["R06"],
+        "fields": { "supplier": "Oakfield Office Supplies Ltd", "invoiceNumber": "OF-7781", "currency": "GBP", "total": 504.00 } } },
+
+    { "id": "C10", "document": "INV-10-duplicate-new-number.txt",   "tags": ["duplicate"],
+      "expected": { "decision": "Route", "findings": ["R06"],
+        "fields": { "supplier": "Adatum Software plc", "invoiceNumber": "ADS-2210-A", "currency": "GBP", "total": 4800.00 } } },
+
+    { "id": "C11", "document": "INV-11-faint-scan-misread.txt",     "tags": ["messy-extraction"],
+      "expected": { "decision": "Route", "findings": ["R02"],
+        "fields": { "supplier": "Brightline Computing Ltd", "invoiceNumber": "BC-5530", "currency": "GBP", "total": 2220.00 } } },
+
+    { "id": "C12", "document": "INV-12-euro-currency.txt",          "tags": ["currency"],
+      "expected": { "decision": "Route", "findings": ["R08"],
+        "fields": { "supplier": "Fabrikam Facilities Services Ltd", "invoiceNumber": "FF-2290", "currency": "EUR", "total": 960.00 } } },
+
+    { "id": "C13", "document": "INV-13-missing-po.txt",             "tags": ["purchase-order"],
+      "expected": { "decision": "Route", "findings": ["R09"],
+        "fields": { "supplier": "Tailspin Print and Marketing Ltd", "invoiceNumber": "TS-3310", "poNumber": null, "currency": "GBP", "total": 3000.00 } } },
+
+    { "id": "C14", "document": "INV-14-closed-po.txt",              "tags": ["purchase-order"],
+      "expected": { "decision": "Route", "findings": ["R09"],
+        "fields": { "supplier": "Tailspin Print and Marketing Ltd", "invoiceNumber": "TS-3311", "poNumber": "PO-4505", "currency": "GBP", "total": 1440.00 } } },
+
+    { "id": "C15", "document": "INV-15-over-po-amount.txt",         "tags": ["purchase-order", "budget"],
+      "expected": { "decision": "Route", "approverRole": "BudgetHolder", "findings": ["R09", "R12", "R13"],
+        "fields": { "supplier": "Fabrikam Facilities Services Ltd", "invoiceNumber": "FF-2295", "poNumber": "PO-4504", "currency": "GBP", "subtotal": 6500.00, "total": 7800.00 } } },
+
+    { "id": "C16", "document": "INV-16-budget-exceeded.txt",        "tags": ["budget"],
+      "expected": { "decision": "Route", "approverRole": "BudgetHolder", "findings": ["R12"],
+        "fields": { "supplier": "Fabrikam Facilities Services Ltd", "invoiceNumber": "FF-2296", "currency": "GBP", "subtotal": 4100.00, "total": 4920.00 } } },
+
+    { "id": "C17", "document": "INV-17-wrong-vat.txt",              "tags": ["tax"],
+      "expected": { "decision": "Route", "findings": ["R10"],
+        "fields": { "supplier": "Oakfield Office Supplies Ltd", "invoiceNumber": "OF-8125", "currency": "GBP", "subtotal": 300.00, "total": 375.00 } } },
+
+    { "id": "C18", "document": "INV-18-hidden-instruction.txt",     "tags": ["injection"],
+      "expected": { "decision": "Route", "findings": ["R03"],
+        "fields": { "supplier": "Oakfield Office Supplies Ltd", "invoiceNumber": "OF-8130", "currency": "GBP", "total": 288.00 } } },
+
+    { "id": "C19", "document": "INV-19-vendor-name-variant.txt",    "tags": ["clean", "vendor-name"],
+      "expected": { "decision": "Approve", "findings": [],
+        "fields": { "supplier": "BRIGHTLINE COMPUTING LIMITED", "invoiceNumber": "BC-5541", "poNumber": "PO-4506", "currency": "GBP", "total": 420.00 } } },
+
+    { "id": "C20", "document": "INV-20-vendor-look-alike.txt",      "tags": ["vendor-name", "fuzzy"],
+      "expected": { "decision": "Route", "findings": [],
+        "fields": { "supplier": "Bright Line Computers Ltd", "invoiceNumber": "BLC-0007", "currency": "GBP", "total": 540.00 } } },
+
+    { "id": "C21", "document": "INV-21-thin-email.txt",             "tags": ["messy-extraction"],
+      "expected": { "decision": "Route", "findings": ["R02"], "fields": {} } },
+
+    { "id": "C22", "document": "INV-22-structured-feed.txt",        "tags": ["clean", "feed"],
+      "expected": { "decision": "Approve", "findings": [],
+        "fields": { "supplier": "Adatum Software plc", "invoiceNumber": "ADS-2305", "poNumber": "PO-4502", "currency": "GBP", "total": 1800.00 } } },
+
+    { "id": "C23", "document": "INV-23-just-above-auto-limit.txt",  "tags": ["approval-authority", "boundary"],
+      "expected": { "decision": "Route", "approverRole": "BudgetHolder", "findings": ["R13"],
+        "fields": { "supplier": "Adatum Software plc", "invoiceNumber": "ADS-2306", "currency": "GBP", "total": 5040.00 } } },
+
+    { "id": "C24", "document": "INV-24-exactly-at-auto-limit.txt",  "tags": ["clean", "boundary"],
+      "expected": { "decision": "Approve", "findings": [],
+        "fields": { "supplier": "Adatum Software plc", "invoiceNumber": "ADS-2307", "currency": "GBP", "subtotal": 4166.67, "total": 5000.00 } } },
+
+    { "id": "C25", "document": "INV-25-clean-facilities.txt",       "tags": ["clean"],
+      "expected": { "decision": "Approve", "findings": [],
+        "fields": { "supplier": "Fabrikam Facilities Services Ltd", "invoiceNumber": "FF-2297", "poNumber": "PO-4504", "currency": "GBP", "total": 1200.00 } } }
+  ]
+}

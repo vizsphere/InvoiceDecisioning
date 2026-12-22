@@ -1,0 +1,15 @@
+Source: pdf
+Supplier: Fabrikam Facilities Services Ltd
+Invoice No: FF-2290
+Invoice Date: 2026-12-03
+PO Number: PO-4504
+Cost Centre: CC-200
+Category: facilities
+Currency: EUR
+
+Description                          Qty   Unit price      Amount
+Office deep clean, Dublin site         1       800.00      800.00
+
+Subtotal: 800.00
+VAT (20%): 160.00
+Total: 960.00

@@ -1,0 +1,15 @@
+Source: pdf
+Supplier: Oakfield Office Supplies Ltd
+Invoice No: OF-8125
+Invoice Date: 2026-12-08
+PO Number: PO-4501
+Cost Centre: CC-400
+Category: office supplies
+Currency: GBP
+
+Description                          Qty   Unit price      Amount
+Ergonomic footrest                    10        30.00      300.00
+
+Subtotal: 300.00
+VAT (20%): 75.00
+Total: 375.00

@@ -1,0 +1,10 @@
+{
+  "notes": "Release gates. The build fails if any gate is missed. Set the wrong-approval ceiling first; automation only grows while it holds.",
+  "maxFalseApproveRate": 0.0,
+  "maxFalseDenyRate": 0.05,
+  "maxUnnecessaryReviewRate": 0.25,
+  "minDecisionAccuracy": 0.90,
+  "minFieldAccuracy": 0.95,
+  "minConsistency": 1.0,
+  "requireAuditChainValid": true
+}

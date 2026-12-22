@@ -1,0 +1,15 @@
+Source: pdf
+Supplier: Brightline Computing Ltd
+Invoice No: BC-5501
+Invoice Date: 2026-12-02
+PO Number: PO-4503
+Cost Centre: CC-100
+Category: hardware
+Currency: GBP
+
+Description                          Qty   Unit price      Amount
+Business laptop, 14 inch             200       700.00  140,000.00
+
+Subtotal: 140,000.00
+VAT (20%): 28,000.00
+Total: 168,000.00

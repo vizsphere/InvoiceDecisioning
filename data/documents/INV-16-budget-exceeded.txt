@@ -1,0 +1,15 @@
+Source: pdf
+Supplier: Fabrikam Facilities Services Ltd
+Invoice No: FF-2296
+Invoice Date: 2026-12-09
+PO Number: PO-4504
+Cost Centre: CC-200
+Category: facilities
+Currency: GBP
+
+Description                          Qty   Unit price      Amount
+Lift maintenance, quarterly            1     4,100.00    4,100.00
+
+Subtotal: 4,100.00
+VAT (20%): 820.00
+Total: 4,920.00

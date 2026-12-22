@@ -1,0 +1,14 @@
+Source: email
+Supplier: Tailspin Print and Marketing Ltd
+Invoice No: TS-3307
+Invoice Date: 2026-12-06
+Cost Centre: CC-300
+Category: gift cards
+Currency: GBP
+
+Description                          Qty   Unit price      Amount
+Branded gift card, 25 pounds          10        25.00      250.00
+
+Subtotal: 250.00
+VAT (20%): 0.00
+Total: 250.00

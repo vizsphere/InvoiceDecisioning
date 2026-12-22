@@ -1,0 +1,14 @@
+Source: pdf
+Supplier: Adatum Software plc
+Invoice No: ADS-2301
+Invoice Date: 2026-12-04
+Cost Centre: CC-100
+Category: software
+Currency: GBP
+
+Description                          Qty   Unit price      Amount
+Diagramming tool licence, annual       5       100.00      500.00
+
+Subtotal: 500.00
+VAT (20%): 100.00
+Total: 600.00

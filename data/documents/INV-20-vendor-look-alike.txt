@@ -1,0 +1,15 @@
+Source: email
+Supplier: Bright Line Computers Ltd
+Invoice No: BLC-0007
+Invoice Date: 2026-12-09
+PO Number: PO-4506
+Cost Centre: CC-100
+Category: hardware
+Currency: GBP
+
+Description                          Qty   Unit price      Amount
+Laptop stand                          10        45.00      450.00
+
+Subtotal: 450.00
+VAT (20%): 90.00
+Total: 540.00

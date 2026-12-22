@@ -1,0 +1,14 @@
+Source: pdf
+Supplier: Globex Supplies Ltd
+Invoice No: GX-1001
+Invoice Date: 2026-12-04
+Cost Centre: CC-400
+Category: office supplies
+Currency: GBP
+
+Description                          Qty   Unit price      Amount
+Desk organiser                        12        15.00      180.00
+
+Subtotal: 180.00
+VAT (20%): 36.00
+Total: 216.00

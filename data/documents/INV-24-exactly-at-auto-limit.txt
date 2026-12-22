@@ -1,0 +1,15 @@
+Source: pdf
+Supplier: Adatum Software plc
+Invoice No: ADS-2307
+Invoice Date: 2026-12-11
+PO Number: PO-4502
+Cost Centre: CC-100
+Category: software
+Currency: GBP
+
+Description                          Qty   Unit price      Amount
+Testing platform, annual               1     4,166.67    4,166.67
+
+Subtotal: 4,166.67
+VAT (20%): 833.33
+Total: 5,000.00

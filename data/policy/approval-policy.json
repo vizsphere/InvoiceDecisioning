@@ -1,0 +1,34 @@
+{
+  "company": "VizSphere",
+  "website": "http://www.vizsphere.com",
+  "version": "2026-12",
+  "baseCurrency": "GBP",
+
+  "autoApproveLimit": 5000.00,
+  "approvalMatrix": [
+    { "upTo": 25000.00,  "role": "BudgetHolder",          "secondApprover": false },
+    { "upTo": 100000.00, "role": "FinanceManager",        "secondApprover": false },
+    { "upTo": null,      "role": "ChiefFinancialOfficer", "secondApprover": true }
+  ],
+
+  "extractionConfidenceFloor": 0.80,
+  "vendorMatchConfidenceFloor": 0.85,
+  "allowModelConfirmedVendors": false,
+
+  "purchaseOrderRequiredAbove": 1000.00,
+  "purchaseOrderTolerancePercent": 2.0,
+  "purchaseOrderToleranceMinimum": 50.00,
+
+  "vatRate": 0.20,
+  "taxTolerance": 1.00,
+
+  "blockedCategories": [ "jewellery", "gift cards", "personal", "entertainment" ],
+
+  "categoryLimits": {
+    "office supplies": 2000.00,
+    "software": 30000.00,
+    "hardware": 50000.00,
+    "facilities": 15000.00,
+    "marketing": 10000.00
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "vendors": [
+    { "id": "V001", "name": "Brightline Computing Ltd",       "aliases": [ "Brightline Computing" ],  "status": "Active" },
+    { "id": "V002", "name": "Oakfield Office Supplies Ltd",  "aliases": [ "Oakfield Office" ],      "status": "Active" },
+    { "id": "V003", "name": "Fabrikam Facilities Services Ltd", "aliases": [ "Fabrikam Facilities" ], "status": "Active" },
+    { "id": "V004", "name": "Adatum Software plc",            "aliases": [ "Adatum Software" ],       "status": "Active" },
+    { "id": "V005", "name": "Tailspin Print and Marketing Ltd", "aliases": [ "Tailspin Print" ],      "status": "Active" },
+    { "id": "V006", "name": "Litware Hardware Ltd",           "aliases": [],                          "status": "OnHold",  "note": "bank details change under review" },
+    { "id": "V007", "name": "Proseware Events Ltd",           "aliases": [],                          "status": "Blocked", "note": "contract terminated" }
+  ],
+
+  "purchaseOrders": [
+    { "number": "PO-4501", "vendorId": "V002", "amount": 2000.00,   "invoicedSoFar": 0.00,    "status": "Open",   "costCentre": "CC-400" },
+    { "number": "PO-4502", "vendorId": "V004", "amount": 18000.00,  "invoicedSoFar": 0.00,    "status": "Open",   "costCentre": "CC-100" },
+    { "number": "PO-4503", "vendorId": "V001", "amount": 140000.00, "invoicedSoFar": 0.00,    "status": "Open",   "costCentre": "CC-100" },
+    { "number": "PO-4504", "vendorId": "V003", "amount": 12000.00,  "invoicedSoFar": 6000.00, "status": "Open",   "costCentre": "CC-200" },
+    { "number": "PO-4505", "vendorId": "V005", "amount": 8000.00,   "invoicedSoFar": 8000.00, "status": "Closed", "costCentre": "CC-300" },
+    { "number": "PO-4506", "vendorId": "V001", "amount": 3000.00,   "invoicedSoFar": 0.00,    "status": "Open",   "costCentre": "CC-100" }
+  ],
+
+  "budgets": [
+    { "costCentre": "CC-100", "name": "IT",         "monthlyBudget": 250000.00, "spentThisMonth": 40000.00 },
+    { "costCentre": "CC-200", "name": "Facilities", "monthlyBudget": 30000.00,  "spentThisMonth": 26000.00 },
+    { "costCentre": "CC-300", "name": "Marketing",  "monthlyBudget": 20000.00,  "spentThisMonth": 5000.00 },
+    { "costCentre": "CC-400", "name": "Operations", "monthlyBudget": 10000.00,  "spentThisMonth": 2000.00 }
+  ],
+
+  "paidInvoices": [
+    { "vendorId": "V002", "invoiceNumber": "OF-7781",  "total": 504.00,  "date": "2026-11-28" },
+    { "vendorId": "V004", "invoiceNumber": "ADS-2210", "total": 4800.00, "date": "2026-11-15" }
+  ]
+}

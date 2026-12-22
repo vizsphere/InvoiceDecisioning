@@ -1,0 +1,14 @@
+Source: pdf
+Supplier: Tailspin Print and Marketing Ltd
+Invoice No: TS-3310
+Invoice Date: 2026-12-05
+Cost Centre: CC-300
+Category: marketing
+Currency: GBP
+
+Description                          Qty   Unit price      Amount
+Printed brochures                   5000         0.50    2,500.00
+
+Subtotal: 2,500.00
+VAT (20%): 500.00
+Total: 3,000.00

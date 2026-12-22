@@ -1,0 +1,9 @@
+# Docling converts PDFs, scans and web pages to text on your own machine.
+#
+#   docker compose up -d      start it (the image takes about 7 GB on disk)
+#   docker compose down       stop it
+services:
+  docling:
+    image: quay.io/docling-project/docling-serve-cpu:v1.42.0
+    ports:
+      - "127.0.0.1:5001:5001"   # only this machine can reach it

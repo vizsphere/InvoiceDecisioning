@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>InvoiceDecisioning</RootNamespace>
+    <NoWarn>$(NoWarn);MEAI001;MAAI001;MAAIW001</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Microsoft Agent Framework: the model calls (Microsoft.Agents.AI) and the decision workflow graph -->
+    <PackageReference Include="Microsoft.Agents.AI" Version="1.28.0" />
+    <PackageReference Include="Microsoft.Agents.AI.Workflows" Version="1.28.0" />
+
+    <!-- Local models through Ollama, exposed as an IChatClient -->
+    <PackageReference Include="OllamaSharp" Version="5.5.2" />
+
+    <!-- Connects the classes (dependency injection) and writes the log file -->
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.13" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Policy, reference data, sample invoices and the evaluation set travel with the app -->
+    <None Include="..\..\data\**\*" LinkBase="data" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

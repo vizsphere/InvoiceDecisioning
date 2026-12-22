@@ -1,0 +1,20 @@
+name: build-and-test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      # The tests use stand-ins for the AI model, so they need neither Ollama nor Docker.
+      - name: Test
+        run: dotnet test InvoiceDecisioning.sln

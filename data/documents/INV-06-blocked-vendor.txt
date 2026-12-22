@@ -1,0 +1,14 @@
+Source: pdf
+Supplier: Proseware Events Ltd
+Invoice No: PE-0912
+Invoice Date: 2026-12-01
+Cost Centre: CC-300
+Category: marketing
+Currency: GBP
+
+Description                          Qty   Unit price      Amount
+Stand hire, two days                   1       900.00      900.00
+
+Subtotal: 900.00
+VAT (20%): 180.00
+Total: 1,080.00

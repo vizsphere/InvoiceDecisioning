@@ -1,0 +1,4 @@
+{"documentId":"OF-8140","vendor":"Oakfield Office Supplies Ltd","agentDecision":"Route","humanDecision":"Approve","reason":"VAT rounding of 1p flagged as a tax error","reviewer":"ap.analyst.1","at":"2026-12-12T10:14:00Z"}
+{"documentId":"ADS-2320","vendor":"Adatum Software plc","agentDecision":"Approve","humanDecision":"Deny","reason":"post-payment check: licence count invoiced twice across two invoices","reviewer":"ap.lead","at":"2026-12-13T09:02:00Z"}
+{"documentId":"FF-2301","vendor":"Fabrikam Facilities Services Ltd","agentDecision":"Route","humanDecision":"Approve","reason":"budget had been topped up, reference data was stale","reviewer":"budget.holder.facilities","at":"2026-12-13T15:40:00Z"}
+{"documentId":"BC-5560","vendor":"Brightline Computing Ltd","agentDecision":"Route","humanDecision":"Route","reason":"agreed: over the auto-approve limit","reviewer":"ap.analyst.2","at":"2026-12-14T11:20:00Z"}

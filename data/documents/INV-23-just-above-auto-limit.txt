@@ -1,0 +1,15 @@
+Source: pdf
+Supplier: Adatum Software plc
+Invoice No: ADS-2306
+Invoice Date: 2026-12-10
+PO Number: PO-4502
+Cost Centre: CC-100
+Category: software
+Currency: GBP
+
+Description                          Qty   Unit price      Amount
+Analytics platform seats, annual      14       300.00    4,200.00
+
+Subtotal: 4,200.00
+VAT (20%): 840.00
+Total: 5,040.00

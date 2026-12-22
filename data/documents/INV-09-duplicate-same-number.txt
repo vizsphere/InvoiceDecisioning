@@ -1,0 +1,16 @@
+Source: pdf
+Supplier: Oakfield Office Supplies Ltd
+Invoice No: OF-7781
+Invoice Date: 2026-11-28
+PO Number: PO-4501
+Cost Centre: CC-400
+Category: office supplies
+Currency: GBP
+
+Description                          Qty   Unit price      Amount
+Printer paper, box of 5 reams         10        24.00      240.00
+Whiteboard markers, pack of 12        12        15.00      180.00
+
+Subtotal: 420.00
+VAT (20%): 84.00
+Total: 504.00

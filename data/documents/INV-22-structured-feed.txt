@@ -1,0 +1,15 @@
+Source: feed
+Supplier: Adatum Software plc
+Invoice No: ADS-2305
+Invoice Date: 2026-12-10
+PO Number: PO-4502
+Cost Centre: CC-100
+Category: software
+Currency: GBP
+
+Description                          Qty   Unit price      Amount
+Code review tool licence, annual       6       250.00    1,500.00
+
+Subtotal: 1,500.00
+VAT (20%): 300.00
+Total: 1,800.00

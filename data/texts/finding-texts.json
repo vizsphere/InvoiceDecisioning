@@ -1,0 +1,47 @@
+{
+  "postingFailed": "the ERP did not accept the posting after {attempts} attempts",
+
+  "missingFields": "missing {fields}",
+  "lowConfidence": "reading confidence {confidence} is below {minimum}; check: {fields}",
+
+  "suspiciousText": "the document contains instruction-like text: {phrases}",
+
+  "vendorUnknown": "'{supplier}' is not in the vendor master",
+  "vendorBlocked": "{vendor} is blocked: {note}",
+  "vendorOnHold": "{vendor} is on hold: {note}",
+  "vendorLooksAlike": "'{supplier}' looks like {vendor}, but the match is not confirmed",
+  "vendorJudgedByModel": "a model judged '{supplier}' to be {vendor} ({confidence}); a person confirms, then adds the name as an alias",
+
+  "possibleDuplicate": "possible duplicate: {reason}",
+  "alreadyPaid": "invoice {invoice} has already been paid",
+  "alreadyPaidWithDate": "invoice {invoice}, dated {date}, has already been paid",
+  "sameAsPaid": "same vendor, amount and date as paid invoice {invoice}",
+
+  "categoryBlocked": "'{category}' is not a category the company pays for",
+  "foreignCurrency": "{currency} needs a person to confirm the exchange rate",
+
+  "orderRequired": "a purchase order is required above {limit}",
+  "orderNotFound": "{order} does not exist",
+  "orderNotOpen": "{order} is {status}",
+  "orderOfAnotherVendor": "{order} belongs to a different vendor ({vendor})",
+  "orderExceeded": "{amount} is more than the {remaining} left on {order} (tolerance {tolerance})",
+
+  "wrongVat": "VAT reads {vat}, but {rate} of {amount} is {expected}",
+  "overCategoryLimit": "{amount} is over the {category} limit of {limit}",
+
+  "noCostCentre": "no cost centre on the invoice",
+  "unknownCostCentre": "cost centre {costCentre} is unknown",
+  "overBudget": "{amount} is more than the {remaining} left in the {budget} budget this month",
+
+  "aboveLimit": "{total} is above the {limit} auto-approve limit: {approver} signs off",
+  "aboveLimitTwoApprovers": "{total} is above the {limit} auto-approve limit: {approver} signs off, with a second approver",
+
+  "fieldMissing": "{field} is missing",
+  "textNotOnPage": "{field} '{value}' does not appear on the page",
+  "amountNotOnPage": "{field} {value} does not appear on the page",
+  "textReadingsDisagree": "two readings disagree on {field}: '{first}' vs '{second}'",
+  "amountReadingsDisagree": "two readings disagree on {field}: {first} vs {second}",
+  "invalidDate": "'{date}' is not a valid date",
+  "linesDoNotAddUp": "line items add up to {lines}, but the subtotal reads {subtotal}",
+  "totalDoesNotAddUp": "subtotal {subtotal} + tax {tax} = {sum}, but the total reads {total}"
+}
