@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+*.user
+TestResults/
+
+# Created when the app runs: audit log, decision logs, converted texts, reports
+out/
+eval-results/
+/Demo
