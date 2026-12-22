@@ -1,7 +1,5 @@
 # Invoice decisioning agent
 
-A demo by VizSphere ([www.vizsphere.com](http://www.vizsphere.com)), written in C# with Microsoft Agent Framework.
-
 An AI agent reads supplier invoices and makes one of three decisions: **approve**, **deny**, or **send to the right person**. The AI model only reads the documents. **Written rules in code make every decision**, and each one is recorded in an audit log that shows any later change.
 
 Everything runs on your own machine. There is no cloud account and no API key.
@@ -245,11 +243,10 @@ The first run is the most useful one. The model was sure that "Bright Line Compu
 ## Learn more
 
 - [Code walkthrough](code-walkthrough.md): follow one invoice through the code
-- [Video demo](Demo/demo-transcript.md): a five-minute script, with its own diagrams and invoices
 - [Documentation](docs/README.md): the company policy, the rules, the design, the evaluation and the guardrails
 
 ## This is a demo
 
 - The payment system, the approval queue and the company records are simple stand-ins in memory.
-- The suppliers, invoices and limits are examples, not VizSphere's real figures.
+- The suppliers, invoices and limits are examples, not a real company's figures.
 - The sample invoices have clear labels. Real ones vary more, so test with your own before relying on it.
