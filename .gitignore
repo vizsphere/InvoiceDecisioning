@@ -10,3 +10,8 @@ TestResults/
 out/
 eval-results/
 /Demo
+
+# Terraform: state and settings stay on your machine
+terraform/.terraform/
+terraform/*.tfstate*
+terraform/terraform.tfvars

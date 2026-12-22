@@ -14,22 +14,15 @@ No document leaves your machine.
 | `DOCLING_ENDPOINT` | `http://localhost:5001` |
 | `AUDIT_FILE` | `out/audit.jsonl` |
 
-## Why a decision takes about 30 seconds
+## Why a decision takes a while
 
-Measured on a laptop with an RTX 4050 (6 GB):
+Almost all the time goes to the model. It writes the whole form as JSON, and Ollama checks that the answer fits the form. The rules, the records and the audit log take a few milliseconds. How long the model takes depends on your computer, and most of all on its graphics card.
 
-| Part | Time |
-|---|---|
-| Loading the model (first invoice, or after 5 idle minutes) | about 8 s |
-| Writing the form as JSON | 10 to 16 s |
-| Ollama checking the output against the form | 10 to 17 s |
-| Rules, records and audit | a few milliseconds |
-
-Before a demo, set `OLLAMA_KEEP_ALIVE=30m` for the Ollama server, so the model stays loaded between invoices. A smaller model doesn't help much: gemma3:4b took 18 to 22 seconds.
+The first invoice also waits while Ollama loads the model. Ollama unloads it after a few idle minutes. To keep it loaded between invoices, set `OLLAMA_KEEP_ALIVE=30m` for the Ollama server.
 
 ## Converting PDFs, scans and HTML
 
-Docling turns a document into text and keeps its tables. [`MarkdownToText.cs`](../src/InvoiceDecisioning/Application/Converting/MarkdownToText.cs) then lines up the columns, and the usual workflow takes over. A document takes 2 to 17 seconds, and scans are the slowest.
+Docling turns a document into text and keeps its tables. [`MarkdownToText.cs`](../src/InvoiceDecisioning/Application/Converting/MarkdownToText.cs) then lines up the columns, and the usual workflow takes over. Scans take the longest.
 
 [`data/originals`](../data/originals) has the sample invoices as real documents: 18 PDFs, 1 faint scan and 5 HTML emails. [`extra-scans`](../data/originals/extra-scans) has three of them again as a scanned PDF, a PNG and a JPG. They were made from the texts in [`data/documents`](../data/documents) by [`create_sample_originals.py`](../tools/create_sample_originals.py), so the conversion can be checked exactly:
 

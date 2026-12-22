@@ -10,3 +10,4 @@ The invoice decisioning demo by VizSphere ([www.vizsphere.com](http://www.vizsph
 | 4. [Evaluation](04-evaluation.md) | Is the agent good enough? |
 | 5. [Guardrails, monitoring and learning](05-guardrails-and-monitoring.md) | What stops mistakes, and how does it get better? |
 | 6. [Running locally](06-running-locally.md) | How do I set up Ollama and Docling? |
+| [Running on Azure](../running-on-azure.md) | How do I create the Azure resources with Terraform and run the agent there? |

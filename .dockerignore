@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+.vs/
+.vscode/
+out/
+eval-results/
+my-texts/
+Demo/
+docs/
+terraform/
+tools/
+.github/
+*.md

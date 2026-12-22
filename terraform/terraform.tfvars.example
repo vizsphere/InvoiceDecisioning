@@ -1,0 +1,6 @@
+# Copy this file to terraform.tfvars and fill it in.
+subscription_id = "00000000-0000-0000-0000-000000000000"
+location        = "uksouth"
+
+# Leave empty on the first apply. After the image is built, set it and apply again.
+container_image = ""

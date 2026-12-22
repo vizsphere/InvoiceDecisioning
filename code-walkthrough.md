@@ -199,7 +199,6 @@ public void A_foreign_currency_goes_to_a_person() => AssertRule("R08", Review(Cl
 |---|---|---|
 | Question | Is our code correct? | Does this model read well enough? |
 | Model | Stand-ins | Real: Ollama |
-| Time | Seconds | About 12 minutes with llama3.1:8b on our laptop |
 | When | Every change | When changing the model or its instructions |
 
 If the tests pass and `--eval` fails, the likely cause is the model rather than the rules.

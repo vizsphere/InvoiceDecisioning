@@ -3,7 +3,7 @@
 The evaluation decides 25 labelled invoices with the real model and compares each decision with the correct one.
 
 ```bash
-dotnet run --project src/InvoiceDecisioning -- --eval                      # about 12 minutes
+dotnet run --project src/InvoiceDecisioning -- --eval
 dotnet run --project src/InvoiceDecisioning -- --eval --repeat 3           # does it give the same answer every time?
 dotnet run --project src/InvoiceDecisioning -- --eval --ollama gemma3:4b   # try another model
 ```

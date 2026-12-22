@@ -2,7 +2,7 @@
 
 An AI agent reads supplier invoices and makes one of three decisions: **approve**, **deny**, or **send to the right person**. The AI model only reads the documents. **Written rules in code make every decision**, and each one is recorded in an audit log that shows any later change.
 
-Everything runs on your own machine. There is no cloud account and no API key.
+Everything runs on your own machine. There is no cloud account and no API key. To run the same code on Azure instead, see [Running on Azure](running-on-azure.md).
 
 ```mermaid
 %%{init: {"theme": "base", "themeVariables": {"background": "#FFFFFF", "primaryColor": "#E8F1FB", "primaryTextColor": "#0F172A", "primaryBorderColor": "#1D4ED8", "lineColor": "#5B6B7B", "edgeLabelBackground": "#FFFFFF", "fontFamily": "Segoe UI, Arial, sans-serif", "fontSize": "15px"}}}%%
@@ -33,7 +33,7 @@ ollama pull llama3.1:8b
 dotnet run --project src/InvoiceDecisioning
 ```
 
-Pick one of the 25 sample invoices by its number. A decision takes 15 to 30 seconds on a laptop, and a status line shows the current step.
+Pick one of the 25 sample invoices by its number. The model needs a little time to read each invoice, and a status line shows the current step.
 
 ```text
 > 18
@@ -71,17 +71,18 @@ See [Running locally](docs/06-running-locally.md).
 
 Run these from the top folder, `InvoiceDecisioning` (the one with this README).
 
-| I want to… | Option | Time | Needs |
-|---|---|---|---|
-| [Use the menu](#use-the-menu) | (none) | 15 to 30 s per invoice | Ollama |
-| [Decide one invoice](#decide-one-invoice) | `--file` | 15 to 30 s | Ollama, and Docling for a PDF, scan or HTML |
-| [Decide a whole folder](#decide-a-whole-folder) | `--batch` | about 10 minutes for 25 invoices | The same as above |
-| [Convert documents to text](#convert-documents-to-text) | `--convert` | 2 to 17 s per document | Docling |
-| [Score the agent](#score-the-agent) | `--eval` | about 12 minutes | Ollama |
-| [Sort people's corrections](#sort-peoples-corrections) | `--feedback` | 1 s | Nothing |
-| [Check the audit log](#check-the-audit-log) | `--verify-audit` | 1 s | Nothing |
-| [Use another model](#use-another-model) | `--ollama` | Depends on the model | Ollama |
-| [Run the tests](#run-the-tests) | `dotnet test` | A few seconds | Nothing |
+| I want to… | Option | Needs |
+|---|---|---|
+| [Use the menu](#use-the-menu) | (none) | Ollama |
+| [Decide one invoice](#decide-one-invoice) | `--file` | Ollama, and Docling for a PDF, scan or HTML |
+| [Decide a whole folder](#decide-a-whole-folder) | `--batch` | The same as above |
+| [Convert documents to text](#convert-documents-to-text) | `--convert` | Docling |
+| [Score the agent](#score-the-agent) | `--eval` | Ollama |
+| [Sort people's corrections](#sort-peoples-corrections) | `--feedback` | Nothing |
+| [Check the audit log](#check-the-audit-log) | `--verify-audit` | Nothing |
+| [Use another model](#use-another-model) | `--ollama` | Ollama |
+| [Use the model in Azure](running-on-azure.md#step-3-try-the-azure-model-from-your-machine) | `--foundry` | Azure resources: see [Running on Azure](running-on-azure.md) |
+| [Run the tests](#run-the-tests) | `dotnet test` | Nothing |
 
 ### Use the menu
 
@@ -243,6 +244,7 @@ The first run is the most useful one. The model was sure that "Bright Line Compu
 ## Learn more
 
 - [Code walkthrough](code-walkthrough.md): follow one invoice through the code
+- [Running on Azure](running-on-azure.md): create the Azure resources with Terraform, then run the same code there
 - [Documentation](docs/README.md): the company policy, the rules, the design, the evaluation and the guardrails
 
 ## This is a demo

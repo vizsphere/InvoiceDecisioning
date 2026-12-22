@@ -6,7 +6,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <RootNamespace>InvoiceDecisioning</RootNamespace>
-    <NoWarn>$(NoWarn);MEAI001;MAAI001;MAAIW001</NoWarn>
+    <NoWarn>$(NoWarn);MEAI001;MAAI001;MAAIW001;OPENAI001</NoWarn>
   </PropertyGroup>
 
   <ItemGroup>
@@ -16,6 +16,11 @@
 
     <!-- Local models through Ollama, exposed as an IChatClient -->
     <PackageReference Include="OllamaSharp" Version="5.5.2" />
+
+    <!-- Azure AI Foundry (optional, used by the foundry option), signed in with Entra ID, so there are no API keys.
+         Keep Microsoft.Extensions.AI.* on the version Agent Framework uses (10.11 for 1.28). -->
+    <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="10.11.0" />
+    <PackageReference Include="Azure.Identity" Version="1.21.0" />
 
     <!-- Connects the classes (dependency injection) and writes the log file -->
     <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.13" />
